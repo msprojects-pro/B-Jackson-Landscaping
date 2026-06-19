@@ -1,0 +1,6 @@
+{
+  "name": "B Jackson Landscaping",
+  "description": "Premium professional landscaping and garden maintenance services in Wakefield, UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

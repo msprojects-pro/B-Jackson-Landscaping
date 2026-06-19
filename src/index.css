@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-forest-900: #14532d;
+  --color-forest-800: #166534;
+  --color-forest-700: #15803d;
+  --color-sage-500: #84cc16;
+  --color-earth-100: #F9F8F4;
+  --color-earth-200: #F1EFE8;
+  --color-earth-300: #E5E2D9;
+  --color-gold-500: #D4AF37;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-earth-100 text-[#1A1A1A] antialiased;
+}
+
+.editorial-card {
+  @apply bg-white border border-earth-300 rounded-[2rem] shadow-sm overflow-hidden;
+}
+
+.editorial-btn-primary {
+  @apply bg-forest-900 text-white px-8 py-4 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-forest-800 transition-all active:scale-95;
+}
+
+.editorial-btn-secondary {
+  @apply border border-forest-900/20 text-forest-900 px-8 py-4 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-forest-900/5 transition-all active:scale-95;
+}
